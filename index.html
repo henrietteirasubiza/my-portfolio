@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>henriette's Portfolio</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+     <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+   <nav>
+    <div class="container">
+        <div class="logo">Henriette🦋</div>
+
+        <div class="menu-toggle" id="menuToggle">
+            <i class="fas fa-bars"></i>
+        </div>
+
+        <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#cv">CV</a></li>
+                <li><a href="#overviewSection">GPA</a></li>
+                <li><a href="#contact">contact</a></li>
+        </ul>
+    </div>
+</nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <img src="n.jpeg" alt="Profile Picture" class="profile-pic">
+            <h1>IRASUBIZA Henriette</h1>
+            <div class="role">Frontend Developer</div>
+            <p class="tagline">Crafting responsive web experience with html,css and javascript</p>
+            <a href="#projects" class="cta-button">View My Work →</a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>I'm henriette!</h3>
+                    <p>i'm computer science student passionate about frontend development</p>
+                    <p>My career goal is to become a Senior frontend Developer, working on innovative products that make a real impact. I thrive in collaborative environments and continuously push myself to learn new technologies.</p>
+                </div>
+                <div class="info-grid">
+                    <div class="info-item">
+                        <i class="fas fa-graduation-cap"></i>
+                        <div>
+                            <strong>Program:Computer Science</strong><br>
+                            INES Ruhengeri, Year II
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <strong>Location</strong><br>
+                            Musanze, Rwanda
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <strong>Email</strong><br>
+                            henrietteirasubiza8@gmail.com
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <strong>Phone</strong><br>
+                            +250 789306003
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+        <div class="container">
+            <h2 class="section-title">Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-card html">
+                    <div class="skill-icon"><i class="fab fa-html5"></i></div>
+                    <h3>HTML</h3>
+                    <div class="skill-bar"><div class="skill-progress" data-width="80%"></div></div>
+                </div>
+                <div class="skill-card css">
+                    <div class="skill-icon"><i class="fab fa-css3-alt"></i></div>
+                    <h3>CSS</h3>
+                    <div class="skill-bar"><div class="skill-progress" data-width="70%"></div></div>
+                </div>
+                <div class="skill-card js">
+                    <div class="skill-icon"><i class="fab fa-js-square"></i></div>
+                    <h3>JavaScript</h3>
+                    <div class="skill-bar"><div class="skill-progress" data-width="65%"></div></div>
+                </div>
+                <div class="skill-card react">
+                    <div class="skill-icon"><i class="fab fa-react"></i></div>
+                    <h3>react</h3>
+                    <div class="skill-bar"><div class="skill-progress" data-width="40%"></div></div>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">My Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="grade.jpeg" alt="">
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">student grade tracer</h3>
+                        <p><strong>problem:</strong>manual grade calculation errors for proffesors.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">tech:</span>
+                            <span class="tech-tag">html</span>
+                            <span class="tech-tag">css</span>
+                            <span class="tech-tag">javascript</span>
+                            
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link github-btn">GitHub</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="book1.jpeg" alt="">
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">library book search</h3>
+                        <p><strong>problem:</strong>library book search</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">tech:</span>
+                            <span class="tech-tag">html</span>
+                            <span class="tech-tag">css</span>
+                            <span class="tech-tag">javascript</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link github-btn">GitHub</a>  
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="weather1.jpeg" alt="">
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Muabze weather Dashboard</h3>
+                        <p><strong>problem:</strong>no quick local weather overview</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">tech:</span>
+                            <span class="tech-tag">html</span>
+                            <span class="tech-tag">css</span>
+                            <span class="tech-tag">javascript</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link github-btn">GitHub</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CV Section -->
+    <section id="cv" class="cv-section">
+        <div class="container">
+            <h2 class="section-title">Download My CV</h2>
+            <p class="cv-description">Get my complete resume with detailed work experience, education, and skills</p>
+            <a href="#" class="cv-download" download>
+                <i class="fas fa-download"></i> Download CV (PDF)
+            </a>
+        </div>
+    </section>
+
+<div class="container">
+
+  <!-<!-- ================= OVERVIEW SECTION ================= -->
+<div id="overviewSection" class="section">
+  <div class="header">
+    <center><h1>GPA Calculator</h1></center>
+  </div>
+<center></center>
+  <div class="step-badge">
+    <div class="step-circle">?</div> Grade Scale Reference
+  </div>
+</center>
+  <div class="card grade-card">
+    <div class="card-title">📊 How Marks Turn Into Grades</div>
+    
+    <div class="table-responsive">
+      <table class="grade-table">
+        <thead>
+          <tr>
+            <th>Mark Range</th>
+            <th>Letter Grade</th>
+            <th>GPA Points</th>
+            <th>Meaning</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>90 – 100</td><td>A</td><td>4.0</td><td>Excellent 🌟</td></tr>
+          <tr><td>85 – 89</td><td>A-</td><td>3.7</td><td>Very Good ✨</td></tr>
+          <tr><td>80 – 84</td><td>B+</td><td>3.3</td><td>Good 👍</td></tr>
+          <tr><td>75 – 79</td><td>B</td><td>3.0</td><td>Good 👍</td></tr>
+          <tr><td>70 – 74</td><td>B-</td><td>2.7</td><td>Above Average</td></tr>
+          <tr><td>65 – 69</td><td>C+</td><td>2.3</td><td>Average</td></tr>
+          <tr><td>60 – 64</td><td>C</td><td>2.0</td><td>Average</td></tr>
+          <tr><td>50 – 59</td><td>D</td><td>1.0</td><td>Below Average ⚠️</td></tr>
+          <tr><td>0 – 49</td><td>F</td><td>0.0</td><td>Fail ❌</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>
+
+    <button class="btn-calc" onclick="startEntering()" style="margin-top:20px;">
+      ➡️ Start Entering Courses
+    </button>
+
+  </div>
+
+
+  <!-- ================= INPUT SECTION ================= -->
+  <div id="inputSection" style="display:none;">
+
+    <div class="step-badge">
+      <div class="step-circle">1</div> Enter Your Courses
+    </div>
+
+    <div class="card">
+      <div class="card-title">📚 Your Courses</div>
+      <div class="course-list" id="courseList"></div>
+      <button class="btn-add" onclick="addCourse()" style="margin-top:12px">
+        ➕ Add Another Course
+      </button>
+    </div>
+
+    <div class="step-badge">
+      <div class="step-circle">2</div> Calculate GPA
+    </div>
+
+    <div class="error" id="errorMsg"></div>
+
+    <button class="btn-calc" onclick="calculate()"> Calculate My GPA</button>
+    <button class="btn-reset" onclick="resetAll()">🔄 Start Over</button>
+
+  </div>
+
+</div>
+
+<!-- ================= RESULT MODAL ================= -->
+<div class="modal" id="resultModal">
+  <div class="modal-content">
+
+    <span class="close-btn" onclick="closeModal()">✖</span>
+
+    <div class="result-card">
+      <span class="result-emoji" id="resultEmoji">🎓</span>
+      <div class="result-gpa" id="gpaVal">0.00</div>
+      <div class="result-gpa-label">out of 4.0 GPA</div>
+
+      <div class="gpa-bar-wrap">
+        <div class="gpa-bar" id="gpaBar"></div>
+      </div>
+
+      <div class="result-class" id="resultClass">—</div>
+
+      <div class="result-grid">
+        <div class="result-stat">
+          <div class="result-stat-val" id="sCourses">0</div>
+          <div class="result-stat-lbl">Courses</div>
+        </div>
+        <div class="result-stat">
+          <div class="result-stat-val" id="sCredits">0</div>
+          <div class="result-stat-lbl">Total Credits</div>
+        </div>
+        <div class="result-stat">
+          <div class="result-stat-val" id="sAvg">0</div>
+          <div class="result-stat-lbl">Average Mark</div>
+        </div>
+        <div class="result-stat">
+          <div class="result-stat-val" id="sTop">—</div>
+          <div class="result-stat-lbl">Best Grade</div>
+        </div>
+      </div>
+
+      <div class="tip-box" id="tipBox"></div>
+    </div>
+
+  </div>
+</div>
+
+<script src="main.js" defer></script>
+
+  <br><br>
+<!-- ================= CONTACT SECTION ================= -->
+<section id="contact" class="section">
+  <div class="container">
+    <h2 class="section-title">Contact Me</h2>
+
+    <div class="contact-card">
+      <form id="contactForm">
+        <div class="form-row">
+          <div class="field">
+            <label for="name">Name</label>
+            <input type="text" id="name" placeholder="Your Name" required>
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input type="email" id="email" placeholder="Your Email" required>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="message">Message</label>
+          <textarea id="message" placeholder="Write your message..." rows="5" required></textarea>
+        </div>
+
+        <button type="submit" class="btn-send">Send Message</button>
+        <p class="form-success" id="formSuccess">Thank you! Your message has been sent.</p>
+      </form>
+    </div>
+  </div>
+</section>
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+           <p>&copy; <span id="currentYear"></span> Henriette. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
