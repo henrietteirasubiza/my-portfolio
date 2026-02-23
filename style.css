@@ -376,8 +376,9 @@ footer { background: black; color: white; text-align: center; padding: 3rem 0; }
 .course-card {
     background: #f8f9ff;
     border: 2px solid #eef1ff;
-    border-radius: 16px;
-    padding: 16px;
+    border-radius: 24px;
+    padding: 32px 24px;
+    text-align: center;
     transition: border-color 0.2s;
     animation: popIn 0.3s ease;
 }
@@ -684,3 +685,4 @@ footer { background: black; color: white; text-align: center; padding: 3rem 0; }
         flex-direction: column;
     }
 }
+
